@@ -46,7 +46,7 @@
             <el-table-column prop="rankLevel" label="职级" width="70" />
             <el-table-column prop="totalPoints" label="总积分" width="80">
               <template #default="{ row }">
-                <span style="color: #409eff; font-weight: 600">{{ row.totalPoints }}</span>
+                <span style="color: #3b82f6; font-weight: 600">{{ row.totalPoints }}</span>
               </template>
             </el-table-column>
           </el-table>
@@ -78,12 +78,6 @@ function handleNodeClick(data: MockDepartment) {
 </script>
 
 <style scoped lang="scss">
-.card-title {
-  font-size: 15px;
-  font-weight: 600;
-  color: #303133;
-  margin-bottom: 16px;
-}
 .tree-node {
   display: flex;
   align-items: center;

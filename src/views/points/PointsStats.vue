@@ -34,7 +34,7 @@
           <template #default="{ row }"><span style="color: #f56c6c">-{{ row.negative }}</span></template>
         </el-table-column>
         <el-table-column prop="net" label="净积分" width="100">
-          <template #default="{ row }"><span style="font-weight: 600; color: #409eff">{{ row.net }}</span></template>
+          <template #default="{ row }"><span style="font-weight: 600; color: #3b82f6">{{ row.net }}</span></template>
         </el-table-column>
         <el-table-column prop="avg" label="人均积分" width="100" />
       </el-table>
@@ -60,7 +60,7 @@ const barOption = {
   xAxis: { type: 'category', data: departmentStats.map(d => d.name) },
   yAxis: { type: 'value' },
   series: [
-    { name: '总积分', type: 'bar', data: departmentStats.map(d => d.points), itemStyle: { color: '#409eff', borderRadius: [4, 4, 0, 0] } },
+    { name: '总积分', type: 'bar', data: departmentStats.map(d => d.points), itemStyle: { color: '#3b82f6', borderRadius: [4, 4, 0, 0] } },
   ],
   grid: { left: 40, right: 20, top: 20, bottom: 40 },
 }
@@ -90,5 +90,4 @@ const summaryData = departmentStats.map(d => ({
 </script>
 
 <style scoped>
-.card-title { font-size: 15px; font-weight: 600; color: #303133; margin-bottom: 16px; }
 </style>

@@ -171,10 +171,4 @@ function handleSave() {
 </script>
 
 <style scoped lang="scss">
-.card-title {
-  font-size: 15px;
-  font-weight: 600;
-  color: #303133;
-  margin-bottom: 12px;
-}
 </style>

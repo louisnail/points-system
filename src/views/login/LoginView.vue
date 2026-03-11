@@ -92,7 +92,7 @@ async function handleLogin() {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #1e293b 0%, #3b82f6 50%, #6366f1 100%);
 }
 
 .login-card {
@@ -148,7 +148,7 @@ async function handleLogin() {
   transition: background 0.2s;
 
   &:hover {
-    background: #ecf5ff;
+    background: #eff6ff;
   }
 }
 

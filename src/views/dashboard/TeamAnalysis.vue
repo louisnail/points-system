@@ -59,9 +59,9 @@ const radarOption = computed(() => ({
   },
   series: [{
     type: 'radar',
-    data: [{ value: currentTeam.value.values, name: selectedDept.value, areaStyle: { color: 'rgba(64,158,255,0.2)' } }],
-    lineStyle: { color: '#409eff' },
-    itemStyle: { color: '#409eff' },
+    data: [{ value: currentTeam.value.values, name: selectedDept.value, areaStyle: { color: 'rgba(59,130,246,0.2)' } }],
+    lineStyle: { color: '#3b82f6' },
+    itemStyle: { color: '#3b82f6' },
   }],
   tooltip: {},
 }))
@@ -79,7 +79,7 @@ const memberBarOption = computed(() => ({
   series: [{
     type: 'bar',
     data: deptMembers.value.map(m => m.totalPoints).reverse(),
-    itemStyle: { color: '#409eff', borderRadius: [0, 4, 4, 0] },
+    itemStyle: { color: '#3b82f6', borderRadius: [0, 4, 4, 0] },
     barWidth: 18,
   }],
   grid: { left: 60, right: 30, top: 10, bottom: 20 },
@@ -88,15 +88,13 @@ const memberBarOption = computed(() => ({
 
 const healthMetrics = [
   { label: '积分活跃度', score: '86', percentage: 86, color: '#67c23a' },
-  { label: '指标覆盖率', score: '72', percentage: 72, color: '#409eff' },
+  { label: '指标覆盖率', score: '72', percentage: 72, color: '#3b82f6' },
   { label: '审核及时率', score: '93', percentage: 93, color: '#67c23a' },
   { label: '积分均衡度', score: '68', percentage: 68, color: '#e6a23c' },
 ]
 </script>
 
 <style scoped lang="scss">
-.card-title { font-size: 15px; font-weight: 600; color: #303133; margin-bottom: 16px; }
-
 .health-cards {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -106,8 +104,8 @@ const healthMetrics = [
 .health-card {
   text-align: center;
   padding: 20px;
-  background: #f5f7fa;
-  border-radius: 8px;
+  background: #f8fafc;
+  border-radius: 12px;
 }
 
 .health-score {

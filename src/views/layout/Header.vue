@@ -89,8 +89,9 @@ function handleCommand(cmd: string) {
 .collapse-btn {
   cursor: pointer;
   color: #606266;
+  transition: color 0.2s ease;
   &:hover {
-    color: #409eff;
+    color: #3b82f6;
   }
 }
 
@@ -106,9 +107,10 @@ function handleCommand(cmd: string) {
   cursor: pointer;
   color: #606266;
   font-size: 14px;
+  transition: color 0.2s ease;
 
   &:hover {
-    color: #409eff;
+    color: #3b82f6;
   }
 }
 </style>

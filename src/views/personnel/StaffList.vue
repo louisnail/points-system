@@ -31,7 +31,7 @@
         <el-table-column prop="hireDate" label="入职日期" width="110" />
         <el-table-column prop="totalPoints" label="总积分" width="80">
           <template #default="{ row }">
-            <span style="font-weight: 600; color: #409eff">{{ row.totalPoints }}</span>
+            <span style="font-weight: 600; color: #3b82f6">{{ row.totalPoints }}</span>
           </template>
         </el-table-column>
         <el-table-column label="状态" width="80">

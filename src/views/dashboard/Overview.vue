@@ -64,7 +64,7 @@ use([CanvasRenderer, LineChart, BarChart, GridComponent, TooltipComponent, Legen
 
 const o = dashboardOverview
 const statCards = [
-  { label: '积分总量', value: o.totalPoints.toLocaleString(), icon: 'Coin', color: '#409eff', bg: '#ecf5ff', growth: o.pointsGrowth },
+  { label: '积分总量', value: o.totalPoints.toLocaleString(), icon: 'Coin', color: '#3b82f6', bg: '#eff6ff', growth: o.pointsGrowth },
   { label: '参与人数', value: o.totalUsers, icon: 'User', color: '#67c23a', bg: '#f0f9eb', growth: o.userGrowth },
   { label: '本月发放', value: o.monthPoints.toLocaleString(), icon: 'TrendCharts', color: '#e6a23c', bg: '#fdf6ec', growth: o.monthGrowth },
   { label: '活跃率', value: o.activeRate + '%', icon: 'Aim', color: '#f56c6c', bg: '#fef0f0', growth: o.activeGrowth },
@@ -78,7 +78,7 @@ const trendOption = {
   series: [
     { name: '加分', type: 'line', data: monthlyTrend.map(m => m.positive), smooth: true, lineStyle: { color: '#67c23a' }, itemStyle: { color: '#67c23a' }, areaStyle: { color: 'rgba(103,194,58,0.1)' } },
     { name: '扣分', type: 'line', data: monthlyTrend.map(m => m.negative), smooth: true, lineStyle: { color: '#f56c6c' }, itemStyle: { color: '#f56c6c' } },
-    { name: '净积分', type: 'line', data: monthlyTrend.map(m => m.net), smooth: true, lineStyle: { color: '#409eff', width: 3 }, itemStyle: { color: '#409eff' } },
+    { name: '净积分', type: 'line', data: monthlyTrend.map(m => m.net), smooth: true, lineStyle: { color: '#3b82f6', width: 3 }, itemStyle: { color: '#3b82f6' } },
   ],
   grid: { left: 50, right: 20, top: 20, bottom: 40 },
 }
@@ -90,7 +90,7 @@ const deptOption = {
   series: [{
     type: 'bar',
     data: departmentStats.map(d => d.points),
-    itemStyle: { color: '#409eff', borderRadius: [4, 4, 0, 0] },
+    itemStyle: { color: '#3b82f6', borderRadius: [4, 4, 0, 0] },
     barWidth: 30,
   }],
   grid: { left: 50, right: 10, top: 20, bottom: 60 },
@@ -110,17 +110,23 @@ const recentActivities = [
 .stat-cards {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 16px;
+  gap: 20px;
   margin-bottom: 20px;
 }
 .stat-card {
   background: #fff;
-  border-radius: 8px;
-  padding: 20px;
+  border-radius: 12px;
+  padding: 24px;
   display: flex;
   align-items: center;
   gap: 16px;
-  box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04), 0 1px 2px rgba(0,0,0,0.06);
+  transition: all 0.2s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08), 0 2px 4px rgba(0,0,0,0.04);
+  }
 }
 .stat-icon {
   width: 48px;
@@ -130,7 +136,7 @@ const recentActivities = [
   align-items: center;
   justify-content: center;
 }
-.stat-value { font-size: 24px; font-weight: 700; color: #303133; }
+.stat-value { font-size: 28px; font-weight: 700; color: #1e293b; }
 .stat-label { font-size: 13px; color: #909399; margin-top: 2px; }
 .stat-growth {
   font-size: 12px;
@@ -140,5 +146,4 @@ const recentActivities = [
   &.up { color: #67c23a; }
   &.down { color: #f56c6c; }
 }
-.card-title { font-size: 15px; font-weight: 600; color: #303133; margin-bottom: 16px; }
 </style>

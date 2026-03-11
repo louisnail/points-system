@@ -47,7 +47,7 @@
         <el-table-column prop="position" label="岗位" />
         <el-table-column prop="totalPoints" label="总积分" width="100">
           <template #default="{ row }">
-            <span style="color: #409eff; font-weight: 700">{{ row.totalPoints }}</span>
+            <span style="color: #3b82f6; font-weight: 700">{{ row.totalPoints }}</span>
           </template>
         </el-table-column>
         <el-table-column label="趋势" width="80">

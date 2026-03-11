@@ -64,7 +64,7 @@ import { useAuthStore } from '@/stores/auth'
 const authStore = useAuthStore()
 
 const stats = [
-  { label: '我的总积分', value: 186, icon: 'Coin', color: '#409eff', bg: '#ecf5ff' },
+  { label: '我的总积分', value: 186, icon: 'Coin', color: '#3b82f6', bg: '#eff6ff' },
   { label: '本月积分', value: 32, icon: 'TrendCharts', color: '#67c23a', bg: '#f0f9eb' },
   { label: '当前排名', value: 'No.5', icon: 'Trophy', color: '#e6a23c', bg: '#fdf6ec' },
   { label: '待审核', value: 3, icon: 'Bell', color: '#f56c6c', bg: '#fef0f0' },
@@ -83,18 +83,24 @@ const recentRecords = [
 .stat-cards {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 16px;
+  gap: 20px;
   margin-bottom: 20px;
 }
 
 .stat-card {
   background: #fff;
-  border-radius: 8px;
-  padding: 20px;
+  border-radius: 12px;
+  padding: 24px;
   display: flex;
   align-items: center;
   gap: 16px;
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.06);
+  transition: all 0.2s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08), 0 2px 4px rgba(0, 0, 0, 0.04);
+  }
 }
 
 .stat-icon {
@@ -107,22 +113,15 @@ const recentRecords = [
 }
 
 .stat-value {
-  font-size: 24px;
+  font-size: 28px;
   font-weight: 700;
-  color: #303133;
+  color: #1e293b;
 }
 
 .stat-label {
   font-size: 13px;
   color: #909399;
   margin-top: 2px;
-}
-
-.card-title {
-  font-size: 16px;
-  font-weight: 600;
-  color: #303133;
-  margin-bottom: 16px;
 }
 
 .quick-actions {

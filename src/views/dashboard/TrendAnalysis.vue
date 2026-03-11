@@ -16,7 +16,7 @@
           <template #default="{ row }"><span style="color: #f56c6c">{{ row.negative }}</span></template>
         </el-table-column>
         <el-table-column prop="net" label="净积分" width="100">
-          <template #default="{ row }"><span style="color: #409eff; font-weight: 600">{{ row.net }}</span></template>
+          <template #default="{ row }"><span style="color: #3b82f6; font-weight: 600">{{ row.net }}</span></template>
         </el-table-column>
         <el-table-column label="环比" width="100">
           <template #default="{ $index }">
@@ -64,5 +64,4 @@ const lineOption = {
 </script>
 
 <style scoped>
-.card-title { font-size: 15px; font-weight: 600; color: #303133; margin-bottom: 16px; }
 </style>

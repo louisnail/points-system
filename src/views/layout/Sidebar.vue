@@ -1,7 +1,7 @@
 <template>
   <div class="sidebar-wrapper">
     <div class="sidebar-logo" :class="{ collapsed: appStore.sidebarCollapsed }">
-      <el-icon :size="24" color="#409eff"><Odometer /></el-icon>
+      <el-icon :size="24" color="#3b82f6"><Odometer /></el-icon>
       <span v-show="!appStore.sidebarCollapsed" class="logo-text">积分管理系统</span>
     </div>
     <el-scrollbar>
@@ -9,9 +9,9 @@
         :default-active="activeMenu"
         :collapse="appStore.sidebarCollapsed"
         :collapse-transition="false"
-        background-color="#304156"
-        text-color="#bfcbd9"
-        active-text-color="#409eff"
+        background-color="#1e293b"
+        text-color="#94a3b8"
+        active-text-color="#3b82f6"
         router
       >
         <!-- 工作台 -->
@@ -113,12 +113,12 @@ const activeMenu = computed(() => route.path)
 }
 
 .sidebar-logo {
-  height: 50px;
+  height: 56px;
   display: flex;
   align-items: center;
   padding: 0 16px;
   gap: 10px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
 
   &.collapsed {
     justify-content: center;
@@ -139,5 +139,19 @@ const activeMenu = computed(() => route.path)
 
 :deep(.el-menu) {
   border-right: none;
+}
+
+:deep(.el-menu-item),
+:deep(.el-sub-menu__title) {
+  transition: all 0.2s ease;
+
+  &:hover {
+    background-color: #334155 !important;
+  }
+}
+
+:deep(.el-menu-item.is-active) {
+  border-left: 3px solid #3b82f6;
+  background-color: rgba(59, 130, 246, 0.08) !important;
 }
 </style>

@@ -210,13 +210,6 @@ function handleSubmit() {
   margin-bottom: 12px;
 }
 
-.card-title {
-  font-size: 15px;
-  font-weight: 600;
-  color: #303133;
-  margin-bottom: 16px;
-}
-
 .match-cards {
   display: flex;
   flex-direction: column;
@@ -231,13 +224,13 @@ function handleSubmit() {
   transition: all 0.2s;
 
   &:hover {
-    border-color: #c6e2ff;
-    background: #f5f9ff;
+    border-color: #bfdbfe;
+    background: #f8fafc;
   }
 
   &.active {
-    border-color: #409eff;
-    background: #ecf5ff;
+    border-color: #3b82f6;
+    background: #eff6ff;
   }
 }
 
@@ -270,7 +263,7 @@ function handleSubmit() {
 }
 
 .match-confidence {
-  color: #409eff;
+  color: #3b82f6;
   font-weight: 600;
 }
 

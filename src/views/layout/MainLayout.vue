@@ -4,7 +4,7 @@
       <Sidebar />
     </el-aside>
     <el-container>
-      <el-header class="main-header" height="50px">
+      <el-header class="main-header" height="56px">
         <Header />
       </el-header>
       <el-main class="main-content">
@@ -28,21 +28,23 @@ const appStore = useAppStore()
 }
 
 .sidebar-container {
-  background: #304156;
+  background: #1e293b;
   transition: width 0.3s;
   overflow: hidden;
 }
 
 .main-header {
   background: #fff;
-  border-bottom: 1px solid #e4e7ed;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
   padding: 0 20px;
   display: flex;
   align-items: center;
+  position: relative;
+  z-index: 1;
 }
 
 .main-content {
-  background: #f0f2f5;
+  background: #f8fafc;
   overflow-y: auto;
 }
 </style>
